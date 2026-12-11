@@ -80,4 +80,4 @@ npm run dev
 Open `http://localhost:5173`. Vite automatically proxies `/api/*` requests to `http://127.0.0.1:8000`.
 
 ### A Glimpse of Revive
-<img width="2690" height="1514" alt="image" src="https://github.com/user-attachments/assets/c6f85cbd-7810-4473-9819-9fb584a7ba71" />
+
